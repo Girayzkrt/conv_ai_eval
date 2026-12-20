@@ -1,0 +1,37 @@
+run,signal_id,speaker,start_ms,end_ms,text,source,turn,n_words,mean_word_len,duration_s
+speech,fcebed22-c717-4109-b3b0-549d6fee893c,agent,1796818400020,1796818400020,What's new? Do you want to talk to me?,text,1,9,3.111111111111111,0.0
+speech,bb09db89-41f9-49c4-94ac-cfa36191e1d2,human,1796818404723,1796818404723,yes,text,2,1,3.0,0.0
+speech,647a8b96-1229-53d9-b610-0f1e8b3aadaa,agent,1796818420752,1796818420752,Hi! I would like to hear about your day. You can say 'stop' at any time. What is your name?,text,3,20,3.4,0.0
+speech,abec2913-aae9-56e8-871d-72ec982e4399,agent,1796818429779,1796818429779,"Nice to meet you, Kofi. Where do you live? The town and the country are enough.",text,4,16,3.75,0.0
+speech,7d758299-e4a3-58b9-85d8-423a34440bc1,agent,1796818438822,1796818438822,"Thank you. You showed me 2 photos, let's start with those. Tell me about your photo of colleagues sharing coffee and laughing: when was that, and who was with you?",text,5,30,4.266666666666667,0.0
+speech,c69b5011-c52a-59a7-8183-e3f8bae74dce,agent,1796818458382,1796818458382,"Colleagues sharing coffee and laughing in HTM Den Haag staff canteen or break room. Tell me about your photo of family reunion at transit stop: when was that, and who was with you?",text,6,33,4.363636363636363,0.0
+speech,407088d2-45cc-5911-baaa-4ccf66124e1a,agent,1796818464222,1796818464222,"Thank you! Now the rest of your day, briefly. Tell me about your morning: when did you get up, and what did you do until lunch?",text,7,26,3.6923076923076925,0.0
+speech,2eac9a93-3bae-5b8d-aab9-ed334fbe79fd,agent,1796818474678,1796818474678,Did I get that right: waking up in the morning and showering in the morning?,text,8,15,4.0,0.0
+speech,1e601392-5ce3-5f25-9dee-b6e6aef44155,agent,1796818479513,1796818479513,"And your afternoon: what did you do, and at what times?",text,9,11,3.8181818181818183,0.0
+speech,7cc87f70-3c64-5d64-b5f9-9896fe7a9d90,agent,1796818482099,1796818482099,"And your evening, until you went to bed?",text,10,8,3.875,0.0
+speech,8f17e81f-ffb3-5bbb-9e72-c6b7227dc672,agent,1796818505274,1796818505274,What time was family reunion and talking?,text,11,7,4.857142857142857,0.0
+speech,d8bb79b7-d431-5a1e-99a4-7dbd5fedeab0,agent,1796818506248,1796818506248,"Do you remember what time waking up, showering and breakfast were?",text,12,11,4.909090909090909,0.0
+speech,02dd1a5c-164e-5e5b-ac9b-cf0ae6246140,agent,1796818512652,1796818512652,"Do you remember what time cycling to work, working and showering were?",text,13,12,4.75,0.0
+speech,2976d7e2-a800-55d1-bb48-c92139b99878,agent,1796818520201,1796818520201,Cycling to work in workplace and working in workplace. Do you remember what time dinner and waking up were?,text,14,19,4.578947368421052,0.0
+speech,72db071b-7e3c-5df1-b37e-8fb34164fb18,agent,1796818536593,1796818536593,"Waking up in The Hague and dinner in The Hague, Netherlands, Europe. Did you use anything for waking up, like an alarm or your phone?",text,15,25,4.16,0.0
+speech,b2fe2d22-58a3-567b-a079-bfd8ae847f4e,agent,1796818543511,1796818543511,"When did family reunion end, and what did you do after that?",text,16,12,3.9166666666666665,0.0
+speech,de5d4dad-b75f-5c13-8115-816aa1a41cd3,agent,1796818546404,1796818546404,"And what did you do after family reunion, around 12:30?",text,17,11,3.909090909090909,0.0
+speech,3b88e468-5b3e-51d5-9a80-331ed08e6776,agent,1796818561681,1796818561681,"Did waking up go on until 12:00, or did you do something else in between?",text,18,16,3.5,0.0
+speech,a5036965-b0f4-5474-b591-18d839f4a3d5,agent,1796818584067,1796818584067,"Did you use anything for showering, like a towel, shampoo or a toothbrush?",text,19,13,4.538461538461538,0.0
+speech,15667b3a-9a40-5255-95ff-cb9ba0dc4752,agent,1796818587681,1796818587681,What did you eat and drink for breakfast and dinner?,text,20,10,4.2,0.0
+speech,9fb65789-f3ce-58c7-bee6-9cd09506c245,agent,1796818592268,1796818592268,What did you work on during working?,text,21,7,4.142857142857143,0.0
+speech,b4945183-f604-53be-8b3f-ab1741fd7297,agent,1796818595230,1796818595230,"Did you use anything for waking up, like an alarm or your phone?",text,22,13,3.8461538461538463,0.0
+speech,ffbddd43-a54c-5679-b265-b2816bbae6df,agent,1796818598256,1796818598256,"Who were you with for breakfast, or were you alone?",text,23,10,4.0,0.0
+speech,257c4ff0-baa7-5ae0-9a52-5e6677c6a9b3,agent,1796818613600,1796818613600,"Who did you work with during working, or were you alone?",text,24,11,4.0,0.0
+speech,086a6a52-1693-5445-b808-c2c7ac9b2813,agent,1796818637128,1796818637128,"Did family reunion go on until 19:00, or did you do something else in between?",text,25,16,3.8125,0.0
+speech,0ff4d58b-f9fa-5030-824e-aab8ae7c8371,agent,1796818638274,1796818638274,Where was showering?,text,26,3,5.666666666666667,0.0
+speech,add7e141-fba9-54d5-8823-0ffa9c5e07a5,agent,1796818640976,1796818640976,"Did you use anything for breakfast, like a plate, a bowl, a mug or a lunch box?",text,27,17,3.4705882352941178,0.0
+speech,eea2a265-aa31-5244-9adf-ea8c8aa6777a,agent,1796818641827,1796818641827,"Did you use anything for talking, like your phone?",text,28,9,4.444444444444445,0.0
+speech,38cad08b-5bdc-5598-8519-01fd719b959c,agent,1796818645322,1796818645322,Is there anything else you did today that we have not talked about yet?,text,29,14,4.071428571428571,0.0
+speech,c23661cb-5ef4-557d-991a-ffa1fedfefdd,agent,1796818648325,1796818648325,What time was driving bus 412?,text,30,6,4.0,0.0
+speech,1c31f85e-9668-5995-a276-de4681ef6194,agent,1796818664809,1796818664809,"Driving bus 412 at quarter past six. Did driving bus 412 go on until 12:00, or did you do something else in between?",text,31,24,3.75,0.0
+speech,243ee5fc-750f-519d-a286-772fdf08233c,agent,1796818668118,1796818668118,"For driving bus 412, did you go on foot, by bike, by car or by public transport, and did you take anything along?",text,32,23,3.739130434782609,0.0
+speech,2bc45455-2124-5d20-9b8d-9a3587fbdc98,agent,1796818691154,1796818691154,Where did you go for driving bus 412?,text,33,8,3.625,0.0
+speech,ec5ea903-98a3-50ef-8a99-01e76ed6ebf9,agent,1796818694518,1796818694518,"Thank you for telling me about your day, Kofi! I noted 13 activities, from 05:00 to 19:00.",text,34,19,3.5789473684210527,0.0
+speech,1bdb8c15-caf2-4c45-a839-737b4c21d635,human,1796818709095,1796818709095,Bye,text,35,1,3.0,0.0
+speech,7398f561-a395-47e7-81c0-aa3054567a3d,agent,1796818709121,1796818709121,Bye Bye,text,36,2,3.0,0.0

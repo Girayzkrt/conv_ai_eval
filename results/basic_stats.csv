@@ -1,0 +1,6 @@
+run,speaker,n_turns,total_words,words_per_turn_mean,words_per_turn_sd,words_per_turn_max,mean_word_len,type_token_ratio,audio_s_mean,audio_s_total
+speech,agent,34,486.0,14.29,7.38,33.0,3.99,0.319,,
+speech,human,2,2.0,1.0,0.0,1.0,3.0,1.0,,
+speech,"human (audio only, no transcript)",14,,,,,,,8.99,116.88
+text,agent,31,497.0,16.03,6.2,30.0,3.95,0.324,,
+text,human,31,951.0,30.68,17.65,79.0,3.71,0.293,,
