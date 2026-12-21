@@ -4,7 +4,7 @@ Individual project for MA Conversational AI & Robots (VU Amsterdam, 2026):
 evaluation of the group 3 day-reconstruction agent on the live experiment
 with the persona **Kofi**.
 
-## Data (`data/`, about 10 MB, also submitted separately as a zip)
+## Data (`data/`)
 
 | Folder | Run |
 |---|---|
