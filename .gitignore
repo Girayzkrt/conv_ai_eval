@@ -2,5 +2,5 @@
 __pycache__/
 *.pyc
 .venv/
-# raw data is submitted separately as a zip
-data/
+.env
+ma-communicative-robots/

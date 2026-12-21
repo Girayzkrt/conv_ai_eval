@@ -1,0 +1,51 @@
+Turn;Turn nr.;Speaker;Response;Event;nr_of_events;nr_of_roles;nr_of_correct_events_exact;nr_of_correct_events_jaccard;nr_of_correct_roles_exact;nr_of_correct_roles_jaccard
+turn17;0;AGENT;And your evening, until you went to bed?;event1,event17,event18,event19,event20;;;;;;
+turn18;1;Kofi;After cycling home, I had chips with my son Kwame in the kitchen. Then I played football with him in the park for an hour. We ate dinner together at 6:00 PM—basmati rice and chicken—with my wife Ama, Kwame, and my daughter Efua. After dinner, I saw a Facebook post where the boy’s mother thanked me, and I showed it to Ama on my phone before going to bed.;event1,event17,event18,event19,event20;5;10;3;3;5.0;5.0
+turn35;2;AGENT;Do you remember what time going to bed was?;event1;;;;;;
+turn36;3;Kofi;I don’t remember the exact time I went to bed, but I know I was home by 19:00, after checking the Facebook post, and I was likely in bed by 21:00.;event1;0;1;0;0;0;0
+turn45;4;AGENT;Did you use anything for going to bed, like an alarm or your phone?;event1;;;;;;
+turn46;5;Kofi;I didn’t use an alarm or my phone to go to bed. I just turned off the light and went to sleep after dinner.;event1;0;0;0;0;0;0
+turn9;6;AGENT;Thank you! Now the rest of your day, briefly. Tell me about your morning: when did you get up, and what did you do until lunch?;event2,event3,event4,event6,event8,event9,event10,event11;;;;;;
+turn10;7;Kofi;I got up at 5:00 AM, woke up to my alarm clock with my wife Ama still asleep. I drank coffee in the dark kitchen, then ate porridge with a banana. I cycled to the depot in the cold, did my bus check with Dennis, and drove line 24 through The Hague. After my first run, I had coffee and a cheese sandwich at the end stop, then drove again. I helped a lost boy around 10:4;event2,event3,event4,event6,event8,event9,event10,event11;7;22;5;6;10.85;13.871
+turn25;8;AGENT;Did waking up go on until 10:45, or did you do something else in between?;event2,event3,event4,event5;;;;;;
+turn26;9;Kofi;No, waking up only lasted five minutes at 5:00 AM. After that, I drank coffee, ate breakfast, and cycled to the depot. I didn’t do anything else until I started my shift at 6:00 AM.;event2,event3,event4,event5;1;8;1;1;4.35;4.95
+turn47;10;AGENT;Who were you with for drinking coffee, coffee and a cheese sandwich and breakfast, or were you alone?;event3,event5,event7;;;;;;
+turn48;11;Kofi;I was alone when I drank coffee and ate my breakfast in the kitchen. I had coffee with the other drivers during my break, but I ate my cheese sandwich by myself.;event3,event5,event7;1;10;0;0;2.25;2.25
+turn53;12;AGENT;Did you use anything for breakfast and coffee, like a plate, a bowl, a mug or a lunch box?;event5;;;;;;
+turn54;13;Kofi;I used a bowl and a spoon for my porridge, and a mug for my coffee. I didn’t use a lunch box for breakfast.;event5;0;2;0;0;0.917;0.917
+turn31;14;AGENT;Do you remember what time doing bus check, running and having coffee and a cheese sandwich were?;event6,event8,event9;;;;;;
+turn32;15;Kofi;I did the bus check at 6:00 AM, ran my first route from 6:15 to 8:30 AM, had coffee at 8:30 AM, and ate my cheese sandwich at 8:45 AM.;event6,event8,event9;0;2;0;0;2.0;2.0
+turn37;16;AGENT;What did you work on during doing bus check?;event6;;;;;;
+turn38;17;Kofi;I checked the tyres, lights, and mirrors of bus 412 using a checklist and a flashlight, while mechanic Dennis was nearby.;event6;0;3;0;0;1.7;1.75
+turn39;18;AGENT;Did you use anything for running, like an alarm, a towel or a toothbrush?;event8;;;;;;
+turn40;19;Kofi;No, I didn’t use anything like an alarm, towel, or toothbrush for running. I just wore my uniform and gloves, and started driving at 6:15 AM.;event8;0;2;0;0;0;0
+turn33;20;AGENT;Did having coffee and a cheese sandwich go on until 10:45, or did you do something else in between?;event9,event11;;;;;;
+turn34;21;Kofi;No, having coffee and the sandwich ended at 8:55 AM. After that, I drove the bus again from 9:00 AM until 10:45 AM.;event9,event11;0;4;0;0;0.5;2.333
+turn5;22;AGENT;Thank you. You showed me 2 photos, let's start with those. Tell me about your photo of family reunion at transit stop: when was that, and who was with you?;event10;;;;;;
+turn6;23;Kofi;That was around 10:45 this morning, when I helped reunite a lost boy with his mother at the bus stop. The boy’s mother hugged him right next to my bus, and a police officer was there too. I’m in the photo, standing beside the bus, and the station building and the line 24 bus are in the background.;event10;1;2;1;1;2.0;2.0
+turn11;24;AGENT;That matches your photo of reuniting a lost boy with his mother! Did you use anything for reuniting a lost boy with his mother, like your phone?;event10;;;;;;
+turn12;25;Kofi;I used the bus radio to call the control room and report the boy. I didn’t use my phone—I kept the boy with me at the stop until his mother arrived with two police officers.;event10;0;4;0;0;2.0;2.167
+turn13;26;AGENT;And your afternoon: what did you do, and at what times?;event11,event12,event13,event14,event15,event16;;;;;;
+turn14;27;Kofi;After reuniting the boy, I drove line 24 one last time until 11:30. I had lunch at the depot—my wife’s chicken stew with rice—while talking to Dennis. Then I had coffee with Priya and Dennis, checked the family chat and football news on my phone. I wrote an incident report with my supervisor Marloes, then cycled home.;event11,event12,event13,event14,event15,event16;4;10;3;3;5.0;5.333
+turn19;28;AGENT;What time was having lunch, checking the family chat and football news and writing an incident report?;event12,event14,event15;;;;;;
+turn20;29;Kofi;I had lunch at 12:30 PM, checked the family chat and football news at 1:10 PM, and wrote the incident report with Marloes at 1:30 PM.;event12,event14,event15;0;1;0;0;1.0;1.0
+turn49;30;AGENT;Did you use anything for lunch, chips and dinner, like a plate, a bowl, a mug or a lunch box?;event12;;;;;;
+turn50;31;Kofi;I used a lunch box for my stew, a bowl for the chips, and plates and spoons for dinner. I didn’t use a mug for any of those meals.;event12;0;2;0;0;0.25;0.4
+turn7;32;AGENT;Tell me about your photo of colleagues sharing coffee and laughing: when was that, and who was with you?;event13;;;;;;
+turn8;33;Kofi;That was around 1:00 PM in the depot canteen, after my shift. I was sitting with Dennis the mechanic and my colleague Priya. We were having coffee and laughing about the lost boy incident.;event13;1;2;1;1;2.0;2.0
+turn15;34;AGENT;That matches your photo of having coffee! Did you use anything for having coffee, like a plate, a bowl, a mug or a lunch box?;event13;;;;;;
+turn16;35;Kofi;I used a mug from the coffee machine in the canteen. I didn’t use a plate or bowl—just the mug, and I had my lunch box with me, but I didn’t open it then.;event13;0;3;0;0;0.976;1.226
+turn41;36;AGENT;Who were you with during checking the family chat and football news?;event14;;;;;;
+turn42;37;Kofi;I was alone in the canteen at the depot when I checked the family WhatsApp group and the football news on my phone.;event14;0;3;0;0;0;0
+turn51;38;AGENT;What did you use during writing an incident report, like a laptop, a notebook or other tools?;event15;;;;;;
+turn52;39;Kofi;I used a computer to write the incident report, and my shift supervisor Marloes was in the office with me.;event15;0;4;0;0;1.333;1.933
+turn21;40;AGENT;What time was cycling home, having chips and playing football?;event16,event17,event18;;;;;;
+turn22;41;Kofi;I cycled home at 2:00 PM, had chips with my son Kwame at 2:30 PM, and played football with him from 3:00 PM to 4:00 PM.;event16,event17,event18;0;0;0;0;0;0
+turn29;42;AGENT;What did you do between 16:00 and 18:00?;event16,event17,event18,event19;;;;;;
+turn30;43;Kofi;I cycled home at 14:00, had chips with my son Kwame at 14:30, played football with him from 15:00 to 16:00, and then had dinner with the whole family at 18:00.;event16,event17,event18,event19;0;9;0;0;6.75;7.083
+turn43;44;AGENT;For cycling home, did you go on foot, by bike, by car or by public transport, and did you take anything along?;event16;;;;;;
+turn44;45;Kofi;I cycled home on my bicycle, wearing my gloves, and didn’t take anything with me except my thoughts.;event16;0;3;0;0;1.0;1.25
+turn55;46;AGENT;Is there anything else you did today that we have not talked about yet?;event18,event20;;;;;;
+turn56;47;Kofi;I played football with my son Kwame in the park after school, and later I checked a Facebook post where the boy’s mother thanked me.;event18,event20;0;6;0;0;1.833;1.833
+turn23;48;AGENT;What time was seeing a Facebook post?;event20;;;;;;
+turn24;49;Kofi;I saw the Facebook post at 7:00 PM, after dinner, while sitting on the sofa with my wife Ama.;event20;0;2;0;0;0;0

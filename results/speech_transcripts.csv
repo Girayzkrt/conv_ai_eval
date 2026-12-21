@@ -1,0 +1,14 @@
+run,signal_id,speaker,start_ms,end_ms,file,source,text,asr_model
+speech,f37dceda-3b01-4b91-b66e-18ffccf34f3e,human,1796818403256,1796818421016.0,audio/f37dceda-3b01-4b91-b66e-18ffccf34f3e.wav,audio,,faster-whisper/small.en
+speech,7af4d96d-216c-4027-95f3-d79ec708ee25,human,1796818428056,1796818429976.0,audio/7af4d96d-216c-4027-95f3-d79ec708ee25.wav,audio,Kofi,faster-whisper/small.en
+speech,55e571e4-7c56-4ab6-9d8c-eed1e78b7483,human,1796818436536,1796818438938.0,audio/55e571e4-7c56-4ab6-9d8c-eed1e78b7483.wav,audio,You,faster-whisper/small.en
+speech,5e2145fb-121b-4517-b97c-50a552739878,human,1796818451172,1796818458617.0,audio/5e2145fb-121b-4517-b97c-50a552739878.wav,audio,"Oh, that was after my lunch. I had coffee with Dennis and Priya and we were talking",faster-whisper/small.en
+speech,4b4407b1-b645-4e4a-abd3-e5ce9364fcd8,human,1796818489656,1796818505496.0,audio/4b4407b1-b645-4e4a-abd3-e5ce9364fcd8.wav,audio,Let me first start with the photo of the reunion. That was an incident. A five year old boy came in my bus.,faster-whisper/small.en
+speech,5c5fea2a-804b-422e-a2a7-a252f32112b3,human,1796818519255,1796818520453.0,audio/5c5fea2a-804b-422e-a2a7-a252f32112b3.wav,audio,Thanks for watching!,faster-whisper/small.en
+speech,295fb68c-17fc-455e-adde-480a94f03f45,human,1796818528537,1796818536692.0,audio/295fb68c-17fc-455e-adde-480a94f03f45.wav,audio,The reunion was at 12 o'clock. The boy lost his mother. I kept...,faster-whisper/small.en
+speech,3c70899b-e1da-44f1-b9a0-ba05ab3fb6df,human,1796818555733,1796818561736.0,audio/3c70899b-e1da-44f1-b9a0-ba05ab3fb6df.wav,audio,"My alarm went off at 5, then I'm",faster-whisper/small.en
+speech,604a6c26-528c-4035-af03-50193731f879,human,1796818567813,1796818584134.0,audio/604a6c26-528c-4035-af03-50193731f879.wav,audio,yeah after having breakfast I went to my work on my bike I had to wear gloves it was very cold,faster-whisper/small.en
+speech,9a3901cf-4231-43bd-94cf-320414e890f2,human,1796818605253,1796818613650.0,audio/9a3901cf-4231-43bd-94cf-320414e890f2.wav,audio,I was alone at breakfast I had porridge and a banana and no sugar,faster-whisper/small.en
+speech,45e736d4-9626-454e-a533-7df9da03df25,human,1796818617813,1796818637252.0,audio/45e736d4-9626-454e-a533-7df9da03df25.wav,audio,"I'm a bus driver, so I work alone, but before I do my shift, I check the bus with Dennis the mechanic. The bus I'm driving is bus 412.",faster-whisper/small.en
+speech,b8f6a64b-c955-4bc4-a4e9-a6d97705c1f0,human,1796818657412,1796818664855.0,audio/b8f6a64b-c955-4bc4-a4e9-a6d97705c1f0.wav,audio,The bus started at 6.15. I did my first shift until 8.30.,faster-whisper/small.en
+speech,a049c296-34b7-4351-9255-13704759cd24,human,1796818686857,1796818691415.0,audio/a049c296-34b7-4351-9255-13704759cd24.wav,audio,I had a break in the morning.,faster-whisper/small.en

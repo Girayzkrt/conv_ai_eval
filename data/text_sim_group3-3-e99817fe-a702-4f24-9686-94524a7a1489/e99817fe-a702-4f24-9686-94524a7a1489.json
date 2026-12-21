@@ -1,0 +1,55 @@
+{
+  "signals": {
+    "image": "./image.json",
+    "text": "./text.json",
+    "audio": "./audio.json"
+  },
+  "@context": {
+    "Scenario": "https://emissor.org#Scenario",
+    "id": "@id",
+    "context": "https://emissor.org#context",
+    "signals": "https://emissor.org#signals",
+    "ruler": "https://emissor.org#ruler"
+  },
+  "id": "e99817fe-a702-4f24-9686-94524a7a1489",
+  "context": {
+    "location_id": "5b44b91a-be3d-4320-bc03-43b39c3094d1",
+    "objects": [],
+    "persons": [],
+    "speaker": {
+      "name": "Human",
+      "uri": "http://cltl.nl/leolani/world/human_speaker"
+    },
+    "location": "{'ip': '130.37.157.208', 'city': 'Amsterdam', 'region': 'North Holland', 'country': 'NL', 'loc': '52.3287,4.8623', 'org': 'AS1103 SURF B.V.', 'postal': '1081', 'timezone': 'Europe/Amsterdam', 'readme': 'https://ipinfo.io/missingauth'}",
+    "@context": {
+      "ScenarioContext": "https://emissor.org#ScenarioContext",
+      "id": "@id",
+      "agent": "https://emissor.org#agent"
+    },
+    "agent": {
+      "name": "Leolani",
+      "uri": "http://cltl.nl/leolani/world/leolani"
+    },
+    "@type": "ScenarioContext",
+    "tenant": "group3",
+    "_py_type": "cltl.combot.event.emissor-LeolaniContext"
+  },
+  "@type": "Scenario",
+  "ruler": {
+    "start": 1796819815043,
+    "container_id": "e99817fe-a702-4f24-9686-94524a7a1489",
+    "@context": {
+      "TemporalRuler": "https://emissor.org#TemporalRuler",
+      "id": "@id",
+      "start": "https://emissor.org#start",
+      "end": "https://emissor.org#end",
+      "container_id": {
+        "@id": "https://emissor.org#container_id",
+        "@type": "@id"
+      }
+    },
+    "end": 1796820079762,
+    "@type": "TemporalRuler",
+    "_py_type": "emissor.representation.container-TemporalRuler"
+  }
+}

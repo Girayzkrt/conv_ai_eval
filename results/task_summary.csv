@@ -1,0 +1,5 @@
+run,mode,gold_events,aligned_events,event_P,event_R,event_F1,role_P,role_R,role_F1,filler_P,filler_R,filler_F1,user_turns_with_extraction,correct_roles_total,correct_roles_per_user_turn
+speech,exact,20,2,0.154,0.1,0.121,0.119,0.054,0.074,0.083,0.046,0.059,,,
+speech,jaccard,20,3,0.231,0.15,0.182,0.203,0.093,0.128,0.119,0.066,0.085,25.0,8.342,0.334
+text,exact,20,14,0.7,0.7,0.7,0.678,0.605,0.639,0.377,0.441,0.407,,,
+text,jaccard,20,15,0.75,0.75,0.75,0.73,0.651,0.689,0.43,0.503,0.463,25.0,59.296,2.372

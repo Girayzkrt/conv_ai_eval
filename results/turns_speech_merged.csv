@@ -1,0 +1,50 @@
+run,signal_id,speaker,start_ms,end_ms,text,source,turn,file,asr_model
+speech,fcebed22-c717-4109-b3b0-549d6fee893c,agent,1796818400020,1796818400020.0,What's new? Do you want to talk to me?,text,1,,
+speech,f37dceda-3b01-4b91-b66e-18ffccf34f3e,human,1796818403256,1796818421016.0,,audio,2,audio/f37dceda-3b01-4b91-b66e-18ffccf34f3e.wav,faster-whisper/small.en
+speech,bb09db89-41f9-49c4-94ac-cfa36191e1d2,human,1796818404723,1796818404723.0,yes,text,3,,
+speech,647a8b96-1229-53d9-b610-0f1e8b3aadaa,agent,1796818420752,1796818420752.0,Hi! I would like to hear about your day. You can say 'stop' at any time. What is your name?,text,4,,
+speech,7af4d96d-216c-4027-95f3-d79ec708ee25,human,1796818428056,1796818429976.0,Kofi,audio,5,audio/7af4d96d-216c-4027-95f3-d79ec708ee25.wav,faster-whisper/small.en
+speech,abec2913-aae9-56e8-871d-72ec982e4399,agent,1796818429779,1796818429779.0,"Nice to meet you, Kofi. Where do you live? The town and the country are enough.",text,6,,
+speech,55e571e4-7c56-4ab6-9d8c-eed1e78b7483,human,1796818436536,1796818438938.0,You,audio,7,audio/55e571e4-7c56-4ab6-9d8c-eed1e78b7483.wav,faster-whisper/small.en
+speech,7d758299-e4a3-58b9-85d8-423a34440bc1,agent,1796818438822,1796818438822.0,"Thank you. You showed me 2 photos, let's start with those. Tell me about your photo of colleagues sharing coffee and laughing: when was that, and who was with you?",text,8,,
+speech,5e2145fb-121b-4517-b97c-50a552739878,human,1796818451172,1796818458617.0,"Oh, that was after my lunch. I had coffee with Dennis and Priya and we were talking",audio,9,audio/5e2145fb-121b-4517-b97c-50a552739878.wav,faster-whisper/small.en
+speech,c69b5011-c52a-59a7-8183-e3f8bae74dce,agent,1796818458382,1796818458382.0,"Colleagues sharing coffee and laughing in HTM Den Haag staff canteen or break room. Tell me about your photo of family reunion at transit stop: when was that, and who was with you?",text,10,,
+speech,407088d2-45cc-5911-baaa-4ccf66124e1a,agent,1796818464222,1796818464222.0,"Thank you! Now the rest of your day, briefly. Tell me about your morning: when did you get up, and what did you do until lunch?",text,11,,
+speech,2eac9a93-3bae-5b8d-aab9-ed334fbe79fd,agent,1796818474678,1796818474678.0,Did I get that right: waking up in the morning and showering in the morning?,text,12,,
+speech,1e601392-5ce3-5f25-9dee-b6e6aef44155,agent,1796818479513,1796818479513.0,"And your afternoon: what did you do, and at what times?",text,13,,
+speech,7cc87f70-3c64-5d64-b5f9-9896fe7a9d90,agent,1796818482099,1796818482099.0,"And your evening, until you went to bed?",text,14,,
+speech,4b4407b1-b645-4e4a-abd3-e5ce9364fcd8,human,1796818489656,1796818505496.0,Let me first start with the photo of the reunion. That was an incident. A five year old boy came in my bus.,audio,15,audio/4b4407b1-b645-4e4a-abd3-e5ce9364fcd8.wav,faster-whisper/small.en
+speech,8f17e81f-ffb3-5bbb-9e72-c6b7227dc672,agent,1796818505274,1796818505274.0,What time was family reunion and talking?,text,16,,
+speech,d8bb79b7-d431-5a1e-99a4-7dbd5fedeab0,agent,1796818506248,1796818506248.0,"Do you remember what time waking up, showering and breakfast were?",text,17,,
+speech,02dd1a5c-164e-5e5b-ac9b-cf0ae6246140,agent,1796818512652,1796818512652.0,"Do you remember what time cycling to work, working and showering were?",text,18,,
+speech,5c5fea2a-804b-422e-a2a7-a252f32112b3,human,1796818519255,1796818520453.0,Thanks for watching!,audio,19,audio/5c5fea2a-804b-422e-a2a7-a252f32112b3.wav,faster-whisper/small.en
+speech,2976d7e2-a800-55d1-bb48-c92139b99878,agent,1796818520201,1796818520201.0,Cycling to work in workplace and working in workplace. Do you remember what time dinner and waking up were?,text,20,,
+speech,295fb68c-17fc-455e-adde-480a94f03f45,human,1796818528537,1796818536692.0,The reunion was at 12 o'clock. The boy lost his mother. I kept...,audio,21,audio/295fb68c-17fc-455e-adde-480a94f03f45.wav,faster-whisper/small.en
+speech,72db071b-7e3c-5df1-b37e-8fb34164fb18,agent,1796818536593,1796818536593.0,"Waking up in The Hague and dinner in The Hague, Netherlands, Europe. Did you use anything for waking up, like an alarm or your phone?",text,22,,
+speech,b2fe2d22-58a3-567b-a079-bfd8ae847f4e,agent,1796818543511,1796818543511.0,"When did family reunion end, and what did you do after that?",text,23,,
+speech,de5d4dad-b75f-5c13-8115-816aa1a41cd3,agent,1796818546404,1796818546404.0,"And what did you do after family reunion, around 12:30?",text,24,,
+speech,3c70899b-e1da-44f1-b9a0-ba05ab3fb6df,human,1796818555733,1796818561736.0,"My alarm went off at 5, then I'm",audio,25,audio/3c70899b-e1da-44f1-b9a0-ba05ab3fb6df.wav,faster-whisper/small.en
+speech,3b88e468-5b3e-51d5-9a80-331ed08e6776,agent,1796818561681,1796818561681.0,"Did waking up go on until 12:00, or did you do something else in between?",text,26,,
+speech,604a6c26-528c-4035-af03-50193731f879,human,1796818567813,1796818584134.0,yeah after having breakfast I went to my work on my bike I had to wear gloves it was very cold,audio,27,audio/604a6c26-528c-4035-af03-50193731f879.wav,faster-whisper/small.en
+speech,a5036965-b0f4-5474-b591-18d839f4a3d5,agent,1796818584067,1796818584067.0,"Did you use anything for showering, like a towel, shampoo or a toothbrush?",text,28,,
+speech,15667b3a-9a40-5255-95ff-cb9ba0dc4752,agent,1796818587681,1796818587681.0,What did you eat and drink for breakfast and dinner?,text,29,,
+speech,9fb65789-f3ce-58c7-bee6-9cd09506c245,agent,1796818592268,1796818592268.0,What did you work on during working?,text,30,,
+speech,b4945183-f604-53be-8b3f-ab1741fd7297,agent,1796818595230,1796818595230.0,"Did you use anything for waking up, like an alarm or your phone?",text,31,,
+speech,ffbddd43-a54c-5679-b265-b2816bbae6df,agent,1796818598256,1796818598256.0,"Who were you with for breakfast, or were you alone?",text,32,,
+speech,9a3901cf-4231-43bd-94cf-320414e890f2,human,1796818605253,1796818613650.0,I was alone at breakfast I had porridge and a banana and no sugar,audio,33,audio/9a3901cf-4231-43bd-94cf-320414e890f2.wav,faster-whisper/small.en
+speech,257c4ff0-baa7-5ae0-9a52-5e6677c6a9b3,agent,1796818613600,1796818613600.0,"Who did you work with during working, or were you alone?",text,34,,
+speech,45e736d4-9626-454e-a533-7df9da03df25,human,1796818617813,1796818637252.0,"I'm a bus driver, so I work alone, but before I do my shift, I check the bus with Dennis the mechanic. The bus I'm driving is bus 412.",audio,35,audio/45e736d4-9626-454e-a533-7df9da03df25.wav,faster-whisper/small.en
+speech,086a6a52-1693-5445-b808-c2c7ac9b2813,agent,1796818637128,1796818637128.0,"Did family reunion go on until 19:00, or did you do something else in between?",text,36,,
+speech,0ff4d58b-f9fa-5030-824e-aab8ae7c8371,agent,1796818638274,1796818638274.0,Where was showering?,text,37,,
+speech,add7e141-fba9-54d5-8823-0ffa9c5e07a5,agent,1796818640976,1796818640976.0,"Did you use anything for breakfast, like a plate, a bowl, a mug or a lunch box?",text,38,,
+speech,eea2a265-aa31-5244-9adf-ea8c8aa6777a,agent,1796818641827,1796818641827.0,"Did you use anything for talking, like your phone?",text,39,,
+speech,38cad08b-5bdc-5598-8519-01fd719b959c,agent,1796818645322,1796818645322.0,Is there anything else you did today that we have not talked about yet?,text,40,,
+speech,c23661cb-5ef4-557d-991a-ffa1fedfefdd,agent,1796818648325,1796818648325.0,What time was driving bus 412?,text,41,,
+speech,b8f6a64b-c955-4bc4-a4e9-a6d97705c1f0,human,1796818657412,1796818664855.0,The bus started at 6.15. I did my first shift until 8.30.,audio,42,audio/b8f6a64b-c955-4bc4-a4e9-a6d97705c1f0.wav,faster-whisper/small.en
+speech,1c31f85e-9668-5995-a276-de4681ef6194,agent,1796818664809,1796818664809.0,"Driving bus 412 at quarter past six. Did driving bus 412 go on until 12:00, or did you do something else in between?",text,43,,
+speech,243ee5fc-750f-519d-a286-772fdf08233c,agent,1796818668118,1796818668118.0,"For driving bus 412, did you go on foot, by bike, by car or by public transport, and did you take anything along?",text,44,,
+speech,a049c296-34b7-4351-9255-13704759cd24,human,1796818686857,1796818691415.0,I had a break in the morning.,audio,45,audio/a049c296-34b7-4351-9255-13704759cd24.wav,faster-whisper/small.en
+speech,2bc45455-2124-5d20-9b8d-9a3587fbdc98,agent,1796818691154,1796818691154.0,Where did you go for driving bus 412?,text,46,,
+speech,ec5ea903-98a3-50ef-8a99-01e76ed6ebf9,agent,1796818694518,1796818694518.0,"Thank you for telling me about your day, Kofi! I noted 13 activities, from 05:00 to 19:00.",text,47,,
+speech,1bdb8c15-caf2-4c45-a839-737b4c21d635,human,1796818709095,1796818709095.0,Bye,text,48,,
+speech,7398f561-a395-47e7-81c0-aa3054567a3d,agent,1796818709121,1796818709121.0,Bye Bye,text,49,,

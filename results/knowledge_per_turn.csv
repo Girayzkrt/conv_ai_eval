@@ -1,0 +1,51 @@
+Turn,Turn nr.,Speaker,Response,Event,nr_of_events,nr_of_roles,nr_of_correct_events_exact,nr_of_correct_events_jaccard,nr_of_correct_roles_exact,nr_of_correct_roles_jaccard,run,user_turn
+turn16,1,Kofi,Let me first start with the photo.,"event1,event8,event9,event10,event12,event13",3.0,16.0,0.0,0.0,0.0,0.0,speech,1
+turn20,3,Kofi,That was an incident.,"event1,event3,event4",0.0,0.0,0.0,0.0,0.0,0.0,speech,2
+turn40,5,Kofi,"I had to wear gloves, it was very cold.",event1,0.0,1.0,0.0,0.0,0.0,0.0,speech,3
+turn44,7,Kofi,and no sugar.,"event1,event3,event4,event5,event6,event8,event9,event10,event11,event12,event13",0.0,0.0,0.0,0.0,0.0,0.0,speech,4
+turn10,9,Kofi,Dennis and,"event2,event3,event4,event5,event6",5.0,15.0,2.0,2.0,3.7,3.7,speech,5
+turn12,11,Kofi,Pre-R.,"event2,event3",0.0,0.0,0.0,0.0,0.0,0.0,speech,6
+turn24,13,Kofi,in my bus. Cri-,"event2,event5,event6,event9,event10",0.0,1.0,0.0,0.0,0.0,0.0,speech,7
+turn26,15,Kofi,The reunion was at 12 o'clock.,"event2,event8,event10",0.0,2.0,0.0,0.0,0.0,0.0,speech,8
+turn30,17,Kofi,My alarm went off at 5.,event2,0.0,1.0,0.0,0.0,1.0,1.0,speech,9
+turn32,19,Kofi,Then I went down to the key,"event2,event3,event4,event5,event6,event8,event9,event10,event11,event12,event13",0.0,0.0,0.0,0.0,0.0,0.0,speech,10
+turn34,21,Kofi,and to,event3,0.0,0.0,0.0,0.0,0.0,0.0,speech,11
+turn48,23,Kofi,"But before I do my shift, I check.",event3,0.0,0.0,0.0,0.0,0.0,0.0,speech,12
+turn36,25,Kofi,"Yeah, after having a breakfast","event4,event10",0.0,0.0,0.0,0.0,0.0,0.0,speech,13
+turn42,27,Kofi,I was alone at breakfast. I had porridge and a banana.,event4,0.0,1.0,0.0,0.0,0.667,0.667,speech,14
+turn22,29,Kofi,a five-year-old boy,"event5,event6,event9",0.0,0.0,0.0,0.0,0.0,0.0,speech,15
+turn38,31,Kofi,I went to my work on my bike.,event6,0.0,1.0,0.0,0.0,0.0,0.0,speech,16
+turn54,33,Kofi,The bus I'm driving is bus 412.,event7,1.0,4.0,0.0,1.0,0.0,1.975,speech,17
+turn56,35,Kofi,I just started at 6.15.,event7,0.0,0.0,0.0,0.0,0.0,0.0,speech,18
+turn58,37,Kofi,I did my first shift.,event7,0.0,0.0,0.0,0.0,0.0,0.0,speech,19
+turn62,39,Kofi,in the morning.,event7,0.0,1.0,0.0,0.0,0.0,1.0,speech,20
+turn8,41,Kofi,I had coffee with,"event8,event12",2.0,7.0,0.0,0.0,0.0,0.0,speech,21
+turn28,43,Kofi,The boy lost his motor.,event8,0.0,0.0,0.0,0.0,0.0,0.0,speech,22
+turn6,45,Kofi,"Oh, that was the after my",event11,1.0,5.0,0.0,0.0,0.0,0.0,speech,23
+turn14,47,Kofi,And we were talking.,event13,1.0,3.0,0.0,0.0,0.0,0.0,speech,24
+turn52,49,Kofi,Canik.,event13,0.0,1.0,0.0,0.0,0.0,0.0,speech,25
+turn18,1,Kofi,"After cycling home, I had chips with my son Kwame in the kitchen. Then I played football with him in the park for an hour. We ate dinner together at 6:00 PM—basmati rice and chicken—with my wife Ama, Kwame, and my daughter Efua. After dinner, I saw a Facebook post where the boy’s mother thanked me, and I showed it to Ama on my phone before going to bed.","event1,event17,event18,event19,event20",5.0,10.0,3.0,3.0,5.0,5.0,text,1
+turn36,3,Kofi,"I don’t remember the exact time I went to bed, but I know I was home by 19:00, after checking the Facebook post, and I was likely in bed by 21:00.",event1,0.0,1.0,0.0,0.0,0.0,0.0,text,2
+turn46,5,Kofi,I didn’t use an alarm or my phone to go to bed. I just turned off the light and went to sleep after dinner.,event1,0.0,0.0,0.0,0.0,0.0,0.0,text,3
+turn10,7,Kofi,"I got up at 5:00 AM, woke up to my alarm clock with my wife Ama still asleep. I drank coffee in the dark kitchen, then ate porridge with a banana. I cycled to the depot in the cold, did my bus check with Dennis, and drove line 24 through The Hague. After my first run, I had coffee and a cheese sandwich at the end stop, then drove again. I helped a lost boy around 10:4","event2,event3,event4,event6,event8,event9,event10,event11",7.0,22.0,5.0,6.0,10.85,13.871,text,4
+turn26,9,Kofi,"No, waking up only lasted five minutes at 5:00 AM. After that, I drank coffee, ate breakfast, and cycled to the depot. I didn’t do anything else until I started my shift at 6:00 AM.","event2,event3,event4,event5",1.0,8.0,1.0,1.0,4.35,4.95,text,5
+turn48,11,Kofi,"I was alone when I drank coffee and ate my breakfast in the kitchen. I had coffee with the other drivers during my break, but I ate my cheese sandwich by myself.","event3,event5,event7",1.0,10.0,0.0,0.0,2.25,2.25,text,6
+turn54,13,Kofi,"I used a bowl and a spoon for my porridge, and a mug for my coffee. I didn’t use a lunch box for breakfast.",event5,0.0,2.0,0.0,0.0,0.917,0.917,text,7
+turn32,15,Kofi,"I did the bus check at 6:00 AM, ran my first route from 6:15 to 8:30 AM, had coffee at 8:30 AM, and ate my cheese sandwich at 8:45 AM.","event6,event8,event9",0.0,2.0,0.0,0.0,2.0,2.0,text,8
+turn38,17,Kofi,"I checked the tyres, lights, and mirrors of bus 412 using a checklist and a flashlight, while mechanic Dennis was nearby.",event6,0.0,3.0,0.0,0.0,1.7,1.75,text,9
+turn40,19,Kofi,"No, I didn’t use anything like an alarm, towel, or toothbrush for running. I just wore my uniform and gloves, and started driving at 6:15 AM.",event8,0.0,2.0,0.0,0.0,0.0,0.0,text,10
+turn34,21,Kofi,"No, having coffee and the sandwich ended at 8:55 AM. After that, I drove the bus again from 9:00 AM until 10:45 AM.","event9,event11",0.0,4.0,0.0,0.0,0.5,2.333,text,11
+turn6,23,Kofi,"That was around 10:45 this morning, when I helped reunite a lost boy with his mother at the bus stop. The boy’s mother hugged him right next to my bus, and a police officer was there too. I’m in the photo, standing beside the bus, and the station building and the line 24 bus are in the background.",event10,1.0,2.0,1.0,1.0,2.0,2.0,text,12
+turn12,25,Kofi,I used the bus radio to call the control room and report the boy. I didn’t use my phone—I kept the boy with me at the stop until his mother arrived with two police officers.,event10,0.0,4.0,0.0,0.0,2.0,2.167,text,13
+turn14,27,Kofi,"After reuniting the boy, I drove line 24 one last time until 11:30. I had lunch at the depot—my wife’s chicken stew with rice—while talking to Dennis. Then I had coffee with Priya and Dennis, checked the family chat and football news on my phone. I wrote an incident report with my supervisor Marloes, then cycled home.","event11,event12,event13,event14,event15,event16",4.0,10.0,3.0,3.0,5.0,5.333,text,14
+turn20,29,Kofi,"I had lunch at 12:30 PM, checked the family chat and football news at 1:10 PM, and wrote the incident report with Marloes at 1:30 PM.","event12,event14,event15",0.0,1.0,0.0,0.0,1.0,1.0,text,15
+turn50,31,Kofi,"I used a lunch box for my stew, a bowl for the chips, and plates and spoons for dinner. I didn’t use a mug for any of those meals.",event12,0.0,2.0,0.0,0.0,0.25,0.4,text,16
+turn8,33,Kofi,"That was around 1:00 PM in the depot canteen, after my shift. I was sitting with Dennis the mechanic and my colleague Priya. We were having coffee and laughing about the lost boy incident.",event13,1.0,2.0,1.0,1.0,2.0,2.0,text,17
+turn16,35,Kofi,"I used a mug from the coffee machine in the canteen. I didn’t use a plate or bowl—just the mug, and I had my lunch box with me, but I didn’t open it then.",event13,0.0,3.0,0.0,0.0,0.976,1.226,text,18
+turn42,37,Kofi,I was alone in the canteen at the depot when I checked the family WhatsApp group and the football news on my phone.,event14,0.0,3.0,0.0,0.0,0.0,0.0,text,19
+turn52,39,Kofi,"I used a computer to write the incident report, and my shift supervisor Marloes was in the office with me.",event15,0.0,4.0,0.0,0.0,1.333,1.933,text,20
+turn22,41,Kofi,"I cycled home at 2:00 PM, had chips with my son Kwame at 2:30 PM, and played football with him from 3:00 PM to 4:00 PM.","event16,event17,event18",0.0,0.0,0.0,0.0,0.0,0.0,text,21
+turn30,43,Kofi,"I cycled home at 14:00, had chips with my son Kwame at 14:30, played football with him from 15:00 to 16:00, and then had dinner with the whole family at 18:00.","event16,event17,event18,event19",0.0,9.0,0.0,0.0,6.75,7.083,text,22
+turn44,45,Kofi,"I cycled home on my bicycle, wearing my gloves, and didn’t take anything with me except my thoughts.",event16,0.0,3.0,0.0,0.0,1.0,1.25,text,23
+turn56,47,Kofi,"I played football with my son Kwame in the park after school, and later I checked a Facebook post where the boy’s mother thanked me.","event18,event20",0.0,6.0,0.0,0.0,1.833,1.833,text,24
+turn24,49,Kofi,"I saw the Facebook post at 7:00 PM, after dinner, while sitting on the sofa with my wife Ama.",event20,0.0,2.0,0.0,0.0,0.0,0.0,text,25

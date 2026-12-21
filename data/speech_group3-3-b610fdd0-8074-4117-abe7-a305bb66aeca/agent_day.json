@@ -1,0 +1,1065 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "bed",
+      "gloves"
+    ],
+    "description": "went to bed",
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "Let me first start with the photo."
+      },
+      {
+        "turn_id": 20,
+        "utterance": "That was an incident."
+      },
+      {
+        "turn_id": 40,
+        "utterance": "I had to wear gloves, it was very cold."
+      },
+      {
+        "turn_id": 44,
+        "utterance": "and no sugar."
+      }
+    ],
+    "where": [
+      "The Hague, Netherlands, Europe"
+    ],
+    "when": [
+      "night"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [],
+    "agent_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "And your evening, until you went to bed?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Do you remember what time waking up, showering and breakfast were?"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "Did you use anything for waking up, like an alarm or your phone?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Who did you work with during working, or were you alone?"
+      }
+    ]
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "Kofi woke up.",
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "Dennis and"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "Pre-R."
+      },
+      {
+        "turn_id": 24,
+        "utterance": "in my bus. Cri-"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "The reunion was at 12 o'clock."
+      },
+      {
+        "turn_id": 30,
+        "utterance": "My alarm went off at 5."
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Then I went down to the key"
+      }
+    ],
+    "where": [
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [],
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "Thank you! Now the rest of your day, briefly. Tell me about your morning: when did you get up, and what did you do until lunch?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Did I get that right: waking up in the morning and showering in the morning?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Cycling to work in workplace and working in workplace. Do you remember what time dinner and waking up were?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Waking up in The Hague and dinner in The Hague, Netherlands, Europe. Did you use anything for waking up, like an alarm or your phone?"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "And what did you do after family reunion, around 12:30?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Did waking up go on until 12:00, or did you do something else in between?"
+      }
+    ]
+  },
+  "event3": {
+    "event_type": "personal_care",
+    "event_label": "showering",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "towel",
+      "shampoo",
+      "toothbrush"
+    ],
+    "description": "Kofi took a shower.",
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "Dennis and"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "Pre-R."
+      },
+      {
+        "turn_id": 20,
+        "utterance": "That was an incident."
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Then I went down to the key"
+      },
+      {
+        "turn_id": 34,
+        "utterance": "and to"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "and no sugar."
+      },
+      {
+        "turn_id": 48,
+        "utterance": "But before I do my shift, I check."
+      }
+    ],
+    "where": [],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [],
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "Thank you! Now the rest of your day, briefly. Tell me about your morning: when did you get up, and what did you do until lunch?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Did I get that right: waking up in the morning and showering in the morning?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Do you remember what time waking up, showering and breakfast were?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Did waking up go on until 12:00, or did you do something else in between?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Did you use anything for showering, like a towel, shampoo or a toothbrush?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Who did you work with during working, or were you alone?"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "Where was showering?"
+      }
+    ]
+  },
+  "event4": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "food",
+      "porridge",
+      "banana"
+    ],
+    "description": "Kofi had breakfast.",
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "Dennis and"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "That was an incident."
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Then I went down to the key"
+      },
+      {
+        "turn_id": 36,
+        "utterance": "Yeah, after having a breakfast"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "I was alone at breakfast. I had porridge and a banana."
+      },
+      {
+        "turn_id": 44,
+        "utterance": "and no sugar."
+      }
+    ],
+    "where": [
+      "his home",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [],
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "Thank you! Now the rest of your day, briefly. Tell me about your morning: when did you get up, and what did you do until lunch?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Do you remember what time waking up, showering and breakfast were?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Did waking up go on until 12:00, or did you do something else in between?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "What did you eat and drink for breakfast and dinner?"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "Who were you with for breakfast, or were you alone?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Who did you work with during working, or were you alone?"
+      }
+    ]
+  },
+  "event5": {
+    "event_type": "travel",
+    "event_label": "cycling to work",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "Kofi cycled to work.",
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "Dennis and"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "a five-year-old boy"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "in my bus. Cri-"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Then I went down to the key"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "and no sugar."
+      }
+    ],
+    "where": [
+      "workplace",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "bicycle",
+      "bike"
+    ],
+    "with_whom": [],
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "Thank you! Now the rest of your day, briefly. Tell me about your morning: when did you get up, and what did you do until lunch?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "Do you remember what time cycling to work, working and showering were?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Cycling to work in workplace and working in workplace. Do you remember what time dinner and waking up were?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Did waking up go on until 12:00, or did you do something else in between?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Who did you work with during working, or were you alone?"
+      }
+    ]
+  },
+  "event6": {
+    "event_type": "work",
+    "event_label": "working",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "Kofi worked at the office.",
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "Dennis and"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "a five-year-old boy"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "in my bus. Cri-"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Then I went down to the key"
+      },
+      {
+        "turn_id": 38,
+        "utterance": "I went to my work on my bike."
+      },
+      {
+        "turn_id": 44,
+        "utterance": "and no sugar."
+      }
+    ],
+    "where": [
+      "workplace",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "bike"
+    ],
+    "with_whom": [],
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "Thank you! Now the rest of your day, briefly. Tell me about your morning: when did you get up, and what did you do until lunch?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "Do you remember what time cycling to work, working and showering were?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Cycling to work in workplace and working in workplace. Do you remember what time dinner and waking up were?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Did waking up go on until 12:00, or did you do something else in between?"
+      },
+      {
+        "turn_id": 37,
+        "utterance": "What did you work on during working?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Who did you work with during working, or were you alone?"
+      }
+    ]
+  },
+  "event7": {
+    "event_type": "travel",
+    "event_label": "driving bus 412",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "bus 412"
+    ],
+    "description": "Kofi was driving bus 412.",
+    "human_turn": [
+      {
+        "turn_id": 54,
+        "utterance": "The bus I'm driving is bus 412."
+      },
+      {
+        "turn_id": 56,
+        "utterance": "I just started at 6.15."
+      },
+      {
+        "turn_id": 58,
+        "utterance": "I did my first shift."
+      },
+      {
+        "turn_id": 62,
+        "utterance": "in the morning."
+      }
+    ],
+    "where": [],
+    "when": [
+      "06:15",
+      "05:00",
+      "quarter past six",
+      "6 o'clock",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 345,
+    "with_what": [
+      "bus 412"
+    ],
+    "with_whom": [],
+    "agent_turn": [
+      {
+        "turn_id": 53,
+        "utterance": "Is there anything else you did today that we have not talked about yet?"
+      },
+      {
+        "turn_id": 55,
+        "utterance": "What time was driving bus 412?"
+      },
+      {
+        "turn_id": 57,
+        "utterance": "Driving bus 412 at quarter past six. Did driving bus 412 go on until 12:00, or did you do something else in between?"
+      },
+      {
+        "turn_id": 61,
+        "utterance": "Where did you go for driving bus 412?"
+      }
+    ]
+  },
+  "event8": {
+    "event_type": "social",
+    "event_label": "family reunion",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "family members",
+      "reunion"
+    ],
+    "description": "Kofi had a family reunion at a transit stop.",
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I had coffee with"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "Let me first start with the photo."
+      },
+      {
+        "turn_id": 26,
+        "utterance": "The reunion was at 12 o'clock."
+      },
+      {
+        "turn_id": 28,
+        "utterance": "The boy lost his motor."
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Then I went down to the key"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "and no sugar."
+      }
+    ],
+    "where": [
+      "transit stop",
+      "The Hague",
+      "Netherlands",
+      "from a photo",
+      "Europe"
+    ],
+    "when": [
+      "12:00",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": null,
+    "with_what": [
+      "transit stop"
+    ],
+    "with_whom": [
+      "family members",
+      "his family"
+    ],
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Colleagues sharing coffee and laughing in HTM Den Haag staff canteen or break room. Tell me about your photo of family reunion at transit stop: when was that, and who was with you?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "And your evening, until you went to bed?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Waking up in The Hague and dinner in The Hague, Netherlands, Europe. Did you use anything for waking up, like an alarm or your phone?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "When did family reunion end, and what did you do after that?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Did waking up go on until 12:00, or did you do something else in between?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Who did you work with during working, or were you alone?"
+      }
+    ]
+  },
+  "event9": {
+    "event_type": "personal_care",
+    "event_label": "showering",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "shower"
+    ],
+    "description": "took a shower",
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "Let me first start with the photo."
+      },
+      {
+        "turn_id": 22,
+        "utterance": "a five-year-old boy"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "in my bus. Cri-"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Then I went down to the key"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "and no sugar."
+      }
+    ],
+    "where": [
+      "The Hague, Netherlands, Europe",
+      "home",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:00",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": null,
+    "with_what": [
+      "shower"
+    ],
+    "with_whom": [],
+    "agent_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "And your evening, until you went to bed?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "Do you remember what time cycling to work, working and showering were?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Cycling to work in workplace and working in workplace. Do you remember what time dinner and waking up were?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Did waking up go on until 12:00, or did you do something else in between?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Who did you work with during working, or were you alone?"
+      }
+    ]
+  },
+  "event10": {
+    "event_type": "meal",
+    "event_label": "dinner",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "dinner",
+      "food"
+    ],
+    "description": "had dinner",
+    "human_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "Let me first start with the photo."
+      },
+      {
+        "turn_id": 24,
+        "utterance": "in my bus. Cri-"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "The reunion was at 12 o'clock."
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Then I went down to the key"
+      },
+      {
+        "turn_id": 36,
+        "utterance": "Yeah, after having a breakfast"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "and no sugar."
+      }
+    ],
+    "where": [
+      "The Hague, Netherlands, Europe",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:00",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": null,
+    "with_what": [
+      "bus"
+    ],
+    "with_whom": [
+      "family members"
+    ],
+    "agent_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "And your evening, until you went to bed?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Cycling to work in workplace and working in workplace. Do you remember what time dinner and waking up were?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Waking up in The Hague and dinner in The Hague, Netherlands, Europe. Did you use anything for waking up, like an alarm or your phone?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Did waking up go on until 12:00, or did you do something else in between?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "What did you eat and drink for breakfast and dinner?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Who did you work with during working, or were you alone?"
+      }
+    ]
+  },
+  "event11": {
+    "event_type": "special",
+    "event_label": "colleagues sharing coffee and laughing",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "three white ceramic mugs with 'HTM' logo",
+      "salt and pepper shakers",
+      "clear glass tumblers",
+      "indoor office canteen seating area",
+      "large windows showing buses outside",
+      "wall sign reading 'HTM Den Haag'",
+      "coffee"
+    ],
+    "description": "Colleagues gathered and enjoyed coffee together, laughing.",
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "Oh, that was the after my"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Then I went down to the key"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "and no sugar."
+      }
+    ],
+    "where": [
+      "HTM Den Haag staff canteen or break room",
+      "indoor commercial building interior",
+      "the office"
+    ],
+    "when": [],
+    "how_long": null,
+    "with_what": [
+      "coffee"
+    ],
+    "with_whom": [
+      "his colleagues"
+    ],
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Thank you. You showed me 2 photos, let's start with those. Tell me about your photo of colleagues sharing coffee and laughing: when was that, and who was with you?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Did waking up go on until 12:00, or did you do something else in between?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Who did you work with during working, or were you alone?"
+      }
+    ]
+  },
+  "event12": {
+    "event_type": "meal",
+    "event_label": "having coffee",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "red and white bus with route number 24",
+      "bus shelter with sign 'Den Haag Centraal'",
+      "HTM uniform jacket",
+      "Dutch police uniform with 'POLITIE' patch",
+      "backpack",
+      "glass-fronted station building",
+      "coffee"
+    ],
+    "description": "Kofi had coffee with colleagues in HTM Den Haag staff canteen or break room.",
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I had coffee with"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "Let me first start with the photo."
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Then I went down to the key"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "and no sugar."
+      }
+    ],
+    "where": [
+      "Den Haag Centraal station forecourt",
+      "bus stop platform",
+      "HTM Den Haag",
+      "The Hague",
+      "Netherlands",
+      "from a photo",
+      "Europe"
+    ],
+    "when": [],
+    "how_long": null,
+    "with_what": [
+      "staff canteen or break room",
+      "coffee"
+    ],
+    "with_whom": [
+      "colleagues"
+    ],
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Colleagues sharing coffee and laughing in HTM Den Haag staff canteen or break room. Tell me about your photo of family reunion at transit stop: when was that, and who was with you?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "And your evening, until you went to bed?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Did waking up go on until 12:00, or did you do something else in between?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Who did you work with during working, or were you alone?"
+      }
+    ]
+  },
+  "event13": {
+    "event_type": "social",
+    "event_label": "talking",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "conversation"
+    ],
+    "description": "Kofi was talking with someone.",
+    "human_turn": [
+      {
+        "turn_id": 14,
+        "utterance": "And we were talking."
+      },
+      {
+        "turn_id": 16,
+        "utterance": "Let me first start with the photo."
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Then I went down to the key"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "and no sugar."
+      },
+      {
+        "turn_id": 52,
+        "utterance": "Canik."
+      }
+    ],
+    "where": [
+      "from a photo"
+    ],
+    "when": [],
+    "how_long": null,
+    "with_what": [
+      "Canik"
+    ],
+    "with_whom": [
+      "family members"
+    ],
+    "agent_turn": [
+      {
+        "turn_id": 13,
+        "utterance": "And your afternoon: what did you do, and at what times?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "And your evening, until you went to bed?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Did waking up go on until 12:00, or did you do something else in between?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Who did you work with during working, or were you alone?"
+      },
+      {
+        "turn_id": 51,
+        "utterance": "Did you use anything for talking, like your phone?"
+      }
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "kofi",
+      "name": "Kofi",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Kofi"
+        }
+      ]
+    },
+    {
+      "entity_id": "family_members",
+      "name": "family members",
+      "type": "group",
+      "description": "",
+      "mentions": [
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "family members"
+        },
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "his family"
+        },
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "family members"
+        },
+        {
+          "event": "event13",
+          "field": "with_whom",
+          "mention": "family members"
+        }
+      ]
+    },
+    {
+      "entity_id": "kofi_s_colleagues",
+      "name": "Kofi's colleagues",
+      "type": "group",
+      "description": "Kofi's colleagues",
+      "mentions": [
+        {
+          "event": "event11",
+          "field": "with_whom",
+          "mention": "his colleagues"
+        },
+        {
+          "event": "event12",
+          "field": "with_whom",
+          "mention": "colleagues"
+        }
+      ]
+    }
+  ]
+}

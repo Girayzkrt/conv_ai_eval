@@ -1,3 +1,9 @@
 pandas
 matplotlib
 scipy
+faster-whisper
+torch
+transformers
+sentencepiece
+protobuf
+openai

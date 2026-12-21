@@ -1,0 +1,51 @@
+Turn;Turn nr.;Speaker;Response;Event;nr_of_events;nr_of_roles;nr_of_correct_events_exact;nr_of_correct_events_jaccard;nr_of_correct_roles_exact;nr_of_correct_roles_jaccard
+turn15;0;AGENT;And your evening, until you went to bed?;event1,event8,event9,event10,event12,event13;;;;;;
+turn16;1;Kofi;Let me first start with the photo.;event1,event8,event9,event10,event12,event13;3;16;0;0;0;0
+turn19;2;AGENT;Do you remember what time waking up, showering and breakfast were?;event1,event3,event4;;;;;;
+turn20;3;Kofi;That was an incident.;event1,event3,event4;0;0;0;0;0;0
+turn39;4;AGENT;Did you use anything for waking up, like an alarm or your phone?;event1;;;;;;
+turn40;5;Kofi;I had to wear gloves, it was very cold.;event1;0;1;0;0;0;0
+turn43;6;AGENT;Who did you work with during working, or were you alone?;event1,event3,event4,event5,event6,event8,event9,event10,event11,event12,event13;;;;;;
+turn44;7;Kofi;and no sugar.;event1,event3,event4,event5,event6,event8,event9,event10,event11,event12,event13;0;0;0;0;0;0
+turn9;8;AGENT;Thank you! Now the rest of your day, briefly. Tell me about your morning: when did you get up, and what did you do until lunch?;event2,event3,event4,event5,event6;;;;;;
+turn10;9;Kofi;Dennis and;event2,event3,event4,event5,event6;5;15;2;2;3.7;3.7
+turn11;10;AGENT;Did I get that right: waking up in the morning and showering in the morning?;event2,event3;;;;;;
+turn12;11;Kofi;Pre-R.;event2,event3;0;0;0;0;0;0
+turn23;12;AGENT;Cycling to work in workplace and working in workplace. Do you remember what time dinner and waking up were?;event2,event5,event6,event9,event10;;;;;;
+turn24;13;Kofi;in my bus. Cri-;event2,event5,event6,event9,event10;0;1;0;0;0;0
+turn25;14;AGENT;Waking up in The Hague and dinner in The Hague, Netherlands, Europe. Did you use anything for waking up, like an alarm or your phone?;event2,event8,event10;;;;;;
+turn26;15;Kofi;The reunion was at 12 o'clock.;event2,event8,event10;0;2;0;0;0;0
+turn29;16;AGENT;And what did you do after family reunion, around 12:30?;event2;;;;;;
+turn30;17;Kofi;My alarm went off at 5.;event2;0;1;0;0;1.0;1.0
+turn31;18;AGENT;Did waking up go on until 12:00, or did you do something else in between?;event2,event3,event4,event5,event6,event8,event9,event10,event11,event12,event13;;;;;;
+turn32;19;Kofi;Then I went down to the key;event2,event3,event4,event5,event6,event8,event9,event10,event11,event12,event13;0;0;0;0;0;0
+turn33;20;AGENT;Did you use anything for showering, like a towel, shampoo or a toothbrush?;event3;;;;;;
+turn34;21;Kofi;and to;event3;0;0;0;0;0;0
+turn47;22;AGENT;Where was showering?;event3;;;;;;
+turn48;23;Kofi;But before I do my shift, I check.;event3;0;0;0;0;0;0
+turn35;24;AGENT;What did you eat and drink for breakfast and dinner?;event4,event10;;;;;;
+turn36;25;Kofi;Yeah, after having a breakfast;event4,event10;0;0;0;0;0;0
+turn41;26;AGENT;Who were you with for breakfast, or were you alone?;event4;;;;;;
+turn42;27;Kofi;I was alone at breakfast. I had porridge and a banana.;event4;0;1;0;0;0.667;0.667
+turn21;28;AGENT;Do you remember what time cycling to work, working and showering were?;event5,event6,event9;;;;;;
+turn22;29;Kofi;a five-year-old boy;event5,event6,event9;0;0;0;0;0;0
+turn37;30;AGENT;What did you work on during working?;event6;;;;;;
+turn38;31;Kofi;I went to my work on my bike.;event6;0;1;0;0;0;0
+turn53;32;AGENT;Is there anything else you did today that we have not talked about yet?;event7;;;;;;
+turn54;33;Kofi;The bus I'm driving is bus 412.;event7;1;4;0;1;0;1.975
+turn55;34;AGENT;What time was driving bus 412?;event7;;;;;;
+turn56;35;Kofi;I just started at 6.15.;event7;0;0;0;0;0;0
+turn57;36;AGENT;Driving bus 412 at quarter past six. Did driving bus 412 go on until 12:00, or did you do something else in between?;event7;;;;;;
+turn58;37;Kofi;I did my first shift.;event7;0;0;0;0;0;0
+turn61;38;AGENT;Where did you go for driving bus 412?;event7;;;;;;
+turn62;39;Kofi;in the morning.;event7;0;1;0;0;0;1.0
+turn7;40;AGENT;Colleagues sharing coffee and laughing in HTM Den Haag staff canteen or break room. Tell me about your photo of family reunion at transit stop: when was that, and who was with you?;event8,event12;;;;;;
+turn8;41;Kofi;I had coffee with;event8,event12;2;7;0;0;0;0
+turn27;42;AGENT;When did family reunion end, and what did you do after that?;event8;;;;;;
+turn28;43;Kofi;The boy lost his motor.;event8;0;0;0;0;0;0
+turn5;44;AGENT;Thank you. You showed me 2 photos, let's start with those. Tell me about your photo of colleagues sharing coffee and laughing: when was that, and who was with you?;event11;;;;;;
+turn6;45;Kofi;Oh, that was the after my;event11;1;5;0;0;0;0
+turn13;46;AGENT;And your afternoon: what did you do, and at what times?;event13;;;;;;
+turn14;47;Kofi;And we were talking.;event13;1;3;0;0;0;0
+turn51;48;AGENT;Did you use anything for talking, like your phone?;event13;;;;;;
+turn52;49;Kofi;Canik.;event13;0;1;0;0;0;0

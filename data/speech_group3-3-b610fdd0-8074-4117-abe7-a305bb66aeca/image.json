@@ -1,0 +1,114 @@
+[
+  {
+    "files": [
+      "image/7eaaa22f-e23f-4258-acbc-92243a273e5f.png"
+    ],
+    "@context": {
+      "ImageSignal": "https://emissor.org#ImageSignal",
+      "id": "@id",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "array": "https://emissor.org#array",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [],
+    "id": "7eaaa22f-e23f-4258-acbc-92243a273e5f",
+    "modality": "IMAGE",
+    "array": "",
+    "time": {
+      "start": 1796818412242,
+      "container_id": "b610fdd0-8074-4117-abe7-a305bb66aeca",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1796818412242,
+      "@type": "TemporalRuler"
+    },
+    "@type": "ImageSignal",
+    "ruler": {
+      "@type": "MultiIndex",
+      "bounds": [
+        0,
+        0,
+        850,
+        567
+      ],
+      "@context": {
+        "MultiIndex": "https://emissor.org#MultiIndex",
+        "id": "@id",
+        "bounds": "https://emissor.org#bounds",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "container_id": "7eaaa22f-e23f-4258-acbc-92243a273e5f",
+      "_py_type": "emissor.representation.container-MultiIndex"
+    }
+  },
+  {
+    "files": [
+      "image/b08c5c91-ffcc-405e-b8cf-7cbee4fbe411.png"
+    ],
+    "@context": {
+      "ImageSignal": "https://emissor.org#ImageSignal",
+      "id": "@id",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "array": "https://emissor.org#array",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [],
+    "id": "b08c5c91-ffcc-405e-b8cf-7cbee4fbe411",
+    "modality": "IMAGE",
+    "array": "",
+    "time": {
+      "start": 1796818417978,
+      "container_id": "b610fdd0-8074-4117-abe7-a305bb66aeca",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1796818417978,
+      "@type": "TemporalRuler"
+    },
+    "@type": "ImageSignal",
+    "ruler": {
+      "@type": "MultiIndex",
+      "bounds": [
+        0,
+        0,
+        850,
+        479
+      ],
+      "@context": {
+        "MultiIndex": "https://emissor.org#MultiIndex",
+        "id": "@id",
+        "bounds": "https://emissor.org#bounds",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "container_id": "b08c5c91-ffcc-405e-b8cf-7cbee4fbe411",
+      "_py_type": "emissor.representation.container-MultiIndex"
+    }
+  }
+]

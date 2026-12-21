@@ -1,0 +1,377 @@
+{
+  "gold": "/home/user/conv_ai_eval/data/kofi_ground_truth.json",
+  "system": "/home/user/conv_ai_eval/data/speech_group3-3-b610fdd0-8074-4117-abe7-a305bb66aeca/agent_day.json",
+  "event_threshold": 0.55,
+  "max_gold_events": null,
+  "nr_of_gold_events": 20,
+  "modes": {
+    "exact": {
+      "events": {
+        "tp": 2.0,
+        "fp": 11.0,
+        "fn": 18.0,
+        "tn": null,
+        "precision": 0.154,
+        "recall": 0.1,
+        "f1": 0.121
+      },
+      "roles": {
+        "total": {
+          "tp": 7.0,
+          "fp": 52.0,
+          "fn": 122.0,
+          "tn": 2.0,
+          "precision": 0.119,
+          "recall": 0.054,
+          "f1": 0.074
+        },
+        "who": {
+          "tp": 2.0,
+          "fp": 11.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.154,
+          "recall": 0.1,
+          "f1": 0.121
+        },
+        "what": {
+          "tp": 1.0,
+          "fp": 9.0,
+          "fn": 14.0,
+          "tn": 1.0,
+          "precision": 0.1,
+          "recall": 0.067,
+          "f1": 0.08
+        },
+        "with_what": {
+          "tp": 0.0,
+          "fp": 9.0,
+          "fn": 20.0,
+          "tn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_whom": {
+          "tp": 0.0,
+          "fp": 5.0,
+          "fn": 14.0,
+          "tn": 1.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "where": {
+          "tp": 2.0,
+          "fp": 9.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.182,
+          "recall": 0.1,
+          "f1": 0.129
+        },
+        "when": {
+          "tp": 2.0,
+          "fp": 8.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.2,
+          "recall": 0.1,
+          "f1": 0.133
+        },
+        "how_long": {
+          "tp": 0.0,
+          "fp": 1.0,
+          "fn": 20.0,
+          "tn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "role_fillers": {
+        "total": {
+          "tp": 6.7,
+          "fp": 74.3,
+          "fn": 140.3,
+          "tn": null,
+          "precision": 0.083,
+          "recall": 0.046,
+          "f1": 0.059
+        },
+        "who": {
+          "tp": 2.0,
+          "fp": 11.0,
+          "fn": 18.0,
+          "tn": null,
+          "precision": 0.154,
+          "recall": 0.1,
+          "f1": 0.121
+        },
+        "what": {
+          "tp": 2.0,
+          "fp": 27.0,
+          "fn": 17.0,
+          "tn": null,
+          "precision": 0.069,
+          "recall": 0.105,
+          "f1": 0.083
+        },
+        "with_what": {
+          "tp": 0.0,
+          "fp": 11.0,
+          "fn": 29.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_whom": {
+          "tp": 0.0,
+          "fp": 6.0,
+          "fn": 19.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "where": {
+          "tp": 1.1,
+          "fp": 9.9,
+          "fn": 18.9,
+          "tn": null,
+          "precision": 0.1,
+          "recall": 0.055,
+          "f1": 0.071
+        },
+        "when": {
+          "tp": 1.6,
+          "fp": 8.4,
+          "fn": 18.4,
+          "tn": null,
+          "precision": 0.16,
+          "recall": 0.08,
+          "f1": 0.107
+        },
+        "how_long": {
+          "tp": 0.0,
+          "fp": 1.0,
+          "fn": 20.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "event_alignment": [
+        {
+          "gold": "event1",
+          "system": "event2",
+          "similarity": 1.0,
+          "gold_label": "waking up",
+          "system_label": "waking up",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; with_what: missing, GOLD ['alarm clock']; with_whom: missing, GOLD ['his wife Ama']; where 0.50: the best match is 'The Hague', GOLD value 4 of 6, which scores 3/6, the most specific GOLD value is 'bedroom of his house in The Hague'; how_long: missing, GOLD [5]"
+        },
+        {
+          "gold": "event3",
+          "system": "event4",
+          "similarity": 0.833,
+          "gold_label": "breakfast",
+          "system_label": "breakfast",
+          "comment": "similarity = 0.5 * time 0.67 + 0.25 * type 1.00 + 0.25 * label 1.00; time: 05:00 instead of 05:20 for 15 minutes; what 2.00 of 2 GOLD values matched: collected ['food', 'porridge', 'banana'], GOLD ['porridge', 'banana']; with_what: missing, GOLD ['bowl', 'spoon']; where 0.60: the best match is 'The Hague', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'kitchen'; when 0.60: the best match is '5 o'clock', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is '05:20'; how_long: missing, GOLD [15]"
+        }
+      ],
+      "entity_alignment": {
+        "kofi": "kofi"
+      }
+    },
+    "jaccard": {
+      "events": {
+        "tp": 3.0,
+        "fp": 10.0,
+        "fn": 17.0,
+        "tn": null,
+        "precision": 0.231,
+        "recall": 0.15,
+        "f1": 0.182
+      },
+      "roles": {
+        "total": {
+          "tp": 12.0,
+          "fp": 47.0,
+          "fn": 117.0,
+          "tn": 2.0,
+          "precision": 0.203,
+          "recall": 0.093,
+          "f1": 0.128
+        },
+        "who": {
+          "tp": 3.0,
+          "fp": 10.0,
+          "fn": 17.0,
+          "tn": 0.0,
+          "precision": 0.231,
+          "recall": 0.15,
+          "f1": 0.182
+        },
+        "what": {
+          "tp": 2.0,
+          "fp": 8.0,
+          "fn": 13.0,
+          "tn": 1.0,
+          "precision": 0.2,
+          "recall": 0.133,
+          "f1": 0.16
+        },
+        "with_what": {
+          "tp": 1.0,
+          "fp": 8.0,
+          "fn": 19.0,
+          "tn": 0.0,
+          "precision": 0.111,
+          "recall": 0.05,
+          "f1": 0.069
+        },
+        "with_whom": {
+          "tp": 0.0,
+          "fp": 5.0,
+          "fn": 14.0,
+          "tn": 1.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "where": {
+          "tp": 2.0,
+          "fp": 9.0,
+          "fn": 18.0,
+          "tn": 0.0,
+          "precision": 0.182,
+          "recall": 0.1,
+          "f1": 0.129
+        },
+        "when": {
+          "tp": 3.0,
+          "fp": 7.0,
+          "fn": 17.0,
+          "tn": 0.0,
+          "precision": 0.3,
+          "recall": 0.15,
+          "f1": 0.2
+        },
+        "how_long": {
+          "tp": 1.0,
+          "fp": 0.0,
+          "fn": 19.0,
+          "tn": 0.0,
+          "precision": 1.0,
+          "recall": 0.05,
+          "f1": 0.095
+        }
+      },
+      "role_fillers": {
+        "total": {
+          "tp": 9.675,
+          "fp": 71.325,
+          "fn": 137.325,
+          "tn": null,
+          "precision": 0.119,
+          "recall": 0.066,
+          "f1": 0.085
+        },
+        "who": {
+          "tp": 3.0,
+          "fp": 10.0,
+          "fn": 17.0,
+          "tn": null,
+          "precision": 0.231,
+          "recall": 0.15,
+          "f1": 0.182
+        },
+        "what": {
+          "tp": 2.25,
+          "fp": 26.75,
+          "fn": 16.75,
+          "tn": null,
+          "precision": 0.078,
+          "recall": 0.118,
+          "f1": 0.094
+        },
+        "with_what": {
+          "tp": 0.333,
+          "fp": 10.667,
+          "fn": 28.667,
+          "tn": null,
+          "precision": 0.03,
+          "recall": 0.011,
+          "f1": 0.017
+        },
+        "with_whom": {
+          "tp": 0.0,
+          "fp": 6.0,
+          "fn": 19.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "where": {
+          "tp": 1.1,
+          "fp": 9.9,
+          "fn": 18.9,
+          "tn": null,
+          "precision": 0.1,
+          "recall": 0.055,
+          "f1": 0.071
+        },
+        "when": {
+          "tp": 2.6,
+          "fp": 7.4,
+          "fn": 17.4,
+          "tn": null,
+          "precision": 0.26,
+          "recall": 0.13,
+          "f1": 0.173
+        },
+        "how_long": {
+          "tp": 0.391,
+          "fp": 0.609,
+          "fn": 19.609,
+          "tn": null,
+          "precision": 0.391,
+          "recall": 0.02,
+          "f1": 0.037
+        }
+      },
+      "event_alignment": [
+        {
+          "gold": "event1",
+          "system": "event2",
+          "similarity": 1.0,
+          "gold_label": "waking up",
+          "system_label": "waking up",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; with_what: missing, GOLD ['alarm clock']; with_whom: missing, GOLD ['his wife Ama']; where 0.50: the best match is 'The Hague', GOLD value 4 of 6, which scores 3/6, the most specific GOLD value is 'bedroom of his house in The Hague'; how_long: missing, GOLD [5]"
+        },
+        {
+          "gold": "event3",
+          "system": "event4",
+          "similarity": 0.833,
+          "gold_label": "breakfast",
+          "system_label": "breakfast",
+          "comment": "similarity = 0.5 * time 0.67 + 0.25 * type 1.00 + 0.25 * label 1.00; time: 05:00 instead of 05:20 for 15 minutes; what 2.00 of 2 GOLD values matched: collected ['food', 'porridge', 'banana'], GOLD ['porridge', 'banana']; with_what: missing, GOLD ['bowl', 'spoon']; where 0.60: the best match is 'The Hague', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is 'kitchen'; when 0.60: the best match is '5 o'clock', GOLD value 3 of 5, which scores 3/5, the most specific GOLD value is '05:20'; how_long: missing, GOLD [15]"
+        },
+        {
+          "gold": "event6",
+          "system": "event7",
+          "similarity": 0.667,
+          "gold_label": "driving the bus",
+          "system_label": "driving bus 412",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 0.00 + 0.25 * label 0.67; type: 'travel' instead of 'work'; label: 'driving bus 412' instead of 'driving the bus'; what 0.25 of 1 GOLD values matched: collected ['bus 412'], GOLD ['bus line 24']; with_what 0.33 of 1 GOLD values matched: collected ['bus 412'], GOLD ['city bus']; with_whom: missing, GOLD ['passengers']; where: missing, GOLD ['bus line 24 through The Hague', 'bus line 24', 'The Hague', 'Netherlands', 'Europe']; how_long 0.39: 345 instead of 135 minutes"
+        }
+      ],
+      "entity_alignment": {
+        "kofi": "kofi"
+      }
+    }
+  }
+}
